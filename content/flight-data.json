@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-18T05:35:38+00:00",
+  "generated_at": "2026-12-20T14:30:10+00:00",
   "source": "My Flight Log/data/flightlog.sqlite",
   "stats": {
-    "total_flights": 207,
-    "total_distance_km": 699394,
-    "total_duration_minutes": 49079,
+    "total_flights": 211,
+    "total_distance_km": 712124,
+    "total_duration_minutes": 52107,
     "total_airports": 79,
     "total_countries": 24,
     "total_airlines": 34,
@@ -30,11 +30,11 @@
     },
     "top_airline": {
       "name": "Singapore Airlines",
-      "count": 32
+      "count": 34
     },
     "top_aircraft": {
       "name": "B737",
-      "count": 42
+      "count": 44
     }
   },
   "airports": {
@@ -122,9 +122,9 @@
       "country": "CN",
       "latitude": 23.392401,
       "longitude": 113.299004,
-      "departures": 5,
-      "arrivals": 7,
-      "visits": 12
+      "departures": 6,
+      "arrivals": 8,
+      "visits": 14
     },
     "CDG": {
       "iata": "CDG",
@@ -628,9 +628,9 @@
       "country": "CN",
       "latitude": 31.735032,
       "longitude": 118.865949,
-      "departures": 16,
-      "arrivals": 17,
-      "visits": 33
+      "departures": 17,
+      "arrivals": 18,
+      "visits": 35
     },
     "NLT": {
       "iata": "NLT",
@@ -771,9 +771,9 @@
       "country": "SG",
       "latitude": 1.35019,
       "longitude": 103.994003,
-      "departures": 41,
-      "arrivals": 44,
-      "visits": 85
+      "departures": 43,
+      "arrivals": 46,
+      "visits": 89
     },
     "SJJ": {
       "iata": "SJJ",
@@ -960,11 +960,24 @@
       "last_year": 2025
     },
     {
+      "origin": "CAN",
+      "destination": "SIN",
+      "count": 3,
+      "distance_km": 7872,
+      "duration_minutes": 453,
+      "airlines": [
+        "China Southern",
+        "Singapore Airlines"
+      ],
+      "first_year": 2026,
+      "last_year": 2026
+    },
+    {
       "origin": "LHR",
       "destination": "SIN",
       "count": 3,
       "distance_km": 32679,
-      "duration_minutes": 1478,
+      "duration_minutes": 2245,
       "airlines": [
         "Singapore Airlines"
       ],
@@ -982,6 +995,19 @@
       ],
       "first_year": 2025,
       "last_year": 2025
+    },
+    {
+      "origin": "SIN",
+      "destination": "CAN",
+      "count": 3,
+      "distance_km": 7872,
+      "duration_minutes": 419,
+      "airlines": [
+        "China Southern",
+        "Singapore Airlines"
+      ],
+      "first_year": 2026,
+      "last_year": 2026
     },
     {
       "origin": "SIN",
@@ -1035,18 +1061,6 @@
       "last_year": 2025
     },
     {
-      "origin": "CAN",
-      "destination": "SIN",
-      "count": 2,
-      "distance_km": 5248,
-      "duration_minutes": 453,
-      "airlines": [
-        "China Southern"
-      ],
-      "first_year": 2026,
-      "last_year": 2026
-    },
-    {
       "origin": "DOH",
       "destination": "SIN",
       "count": 2,
@@ -1083,6 +1097,18 @@
       ],
       "first_year": 2019,
       "last_year": 2026
+    },
+    {
+      "origin": "NKG",
+      "destination": "SIN",
+      "count": 2,
+      "distance_km": 7482,
+      "duration_minutes": 332,
+      "airlines": [
+        "Xiamen Airlines"
+      ],
+      "first_year": 2026,
+      "last_year": 2027
     },
     {
       "origin": "NKG",
@@ -1132,18 +1158,6 @@
       ],
       "first_year": 2026,
       "last_year": 2027
-    },
-    {
-      "origin": "SIN",
-      "destination": "CAN",
-      "count": 2,
-      "distance_km": 5248,
-      "duration_minutes": 419,
-      "airlines": [
-        "China Southern"
-      ],
-      "first_year": 2026,
-      "last_year": 2026
     },
     {
       "origin": "SIN",
@@ -1773,6 +1787,7 @@
       "destination": "LHR",
       "count": 1,
       "distance_km": 2515,
+      "duration_minutes": 205,
       "airlines": [
         "Turkish Airlines"
       ],
@@ -1784,6 +1799,7 @@
       "destination": "SIN",
       "count": 1,
       "distance_km": 8648,
+      "duration_minutes": 587,
       "airlines": [
         "Turkish Airlines"
       ],
@@ -1926,6 +1942,7 @@
       "destination": "IST",
       "count": 1,
       "distance_km": 2505,
+      "duration_minutes": 196,
       "airlines": [
         "Turkish Airlines"
       ],
@@ -2145,17 +2162,6 @@
       ],
       "first_year": 2016,
       "last_year": 2016
-    },
-    {
-      "origin": "NKG",
-      "destination": "SIN",
-      "count": 1,
-      "distance_km": 3741,
-      "airlines": [
-        "Xiamen Airlines"
-      ],
-      "first_year": 2027,
-      "last_year": 2027
     },
     {
       "origin": "NKG",
@@ -2653,6 +2659,7 @@
       "destination": "IST",
       "count": 1,
       "distance_km": 8648,
+      "duration_minutes": 671,
       "airlines": [
         "Turkish Airlines"
       ],
@@ -2706,6 +2713,18 @@
       ],
       "first_year": 2025,
       "last_year": 2025
+    },
+    {
+      "origin": "SIN",
+      "destination": "NKG",
+      "count": 1,
+      "distance_km": 3741,
+      "duration_minutes": 270,
+      "airlines": [
+        "Scoot"
+      ],
+      "first_year": 2026,
+      "last_year": 2026
     },
     {
       "origin": "SIN",
