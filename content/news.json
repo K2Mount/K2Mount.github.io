@@ -1,12 +1,21 @@
 [
   {
     "date": "2026-12-24",
-    "displayDate": "DEC 24",
+    "displayDate": "Dec 24",
     "category": "PUBLICATION",
     "journal": "Precision Chemistry",
-    "title": "A New Route to Mild Nanocluster Synthesis",
-    "text": "Our study on mild nanocluster synthesis using reducing sugars has been published in Precision Chemistry. We introduce a new synthetic approach that harnesses the reducing power of sugars to form nanoclusters under mild conditions.",
-    "textZh": "我们利用还原性糖温和合成纳米团簇的研究已在《Precision Chemistry》发表。这项工作提出了一种新的合成方法，利用糖的还原性，在温和条件下构筑纳米团簇。"
+    "title": "A Sweeter Route to Nanocluster Synthesis",
+    "text": "Our study has been published in Precision Chemistry. We show how reducing sugars can serve as mild reductants for the synthesis of atomically precise metal nanoclusters.",
+    "textZh": "我们的研究已在《Precision Chemistry》发表。我们展示了如何利用还原糖作为温和的还原剂，合成原子精确的金属纳米团簇。"
+  },
+  {
+    "date": "2026-11-12",
+    "displayDate": "NOV 12",
+    "category": "PUBLICATION",
+    "journal": "Nature Communications",
+    "title": "Host–Guest Recognition on Nanocluster Surfaces",
+    "text": "Our study is now available online in Nature Communications. We show how ligands on gold nanoclusters rearrange to form binding pockets for molecular guests.",
+    "textZh": "我们关于纳米团簇表面主–客体识别的研究已在《Nature Communications》在线发表。研究揭示了金纳米团簇表面的配体如何动态重排，形成可结合客体分子的口袋。"
   },
   {
     "date": "2026-11-02",
@@ -18,15 +27,6 @@
     "location": "London, UK",
     "text": "I attended Wiley’s Advanced Summit in London, where this year’s theme was “Where Technology Meets Life.”",
     "textZh": "参加了 Wiley 在伦敦举办的 2026 年 Advanced Summit，本届峰会的主题是「科技遇见生活」。"
-  },
-  {
-    "date": "2026-11-12",
-    "displayDate": "NOV 12",
-    "category": "PUBLICATION",
-    "journal": "Nature Communications",
-    "title": "Host–Guest Recognition on Nanocluster Surfaces",
-    "text": "Our study is now available online in Nature Communications. We show how ligands on gold nanoclusters rearrange to form binding pockets for molecular guests.",
-    "textZh": "我们关于纳米团簇表面主–客体识别的研究已在《Nature Communications》在线发表。研究揭示了金纳米团簇表面的配体如何动态重排，形成可结合客体分子的口袋。"
   },
   {
     "date": "2026-08-27",
@@ -106,10 +106,19 @@
     "date": "2026-01-13",
     "displayDate": "JAN 13",
     "category": "PUBLICATION",
-    "title": "JACS Accepted: Atomic-Resolved Gold Nanostructure Evolution!",
+    "title": "Building Gold Nanostructures, One Tetrahedron at a Time",
     "journal": "Journal of the American Chemical Society",
-    "text": "Our work on tetrahedral-unit assembly in atomic-resolved gold nanostructure evolution was published in JACS.",
-    "textZh": "我们在 JACS 发表金纳米结构原子分辨演化研究，揭示由四面体结构单元主导的组装路径。"
+    "text": "Our study has been published in the Journal of the American Chemical Society. We reveal how tetrahedral building units assemble as gold nanostructures evolve with atomic precision.",
+    "textZh": "我们的研究已在《Journal of the American Chemical Society》发表。我们揭示了金纳米结构在原子尺度的演化过程中，四面体结构单元如何逐步组装。"
+  },
+  {
+    "date": "2026-01-02",
+    "displayDate": "Jan 02",
+    "category": "PUBLICATION",
+    "journal": "PNAS Nexus",
+    "title": "Metal Nanoclusters in Water",
+    "text": "Our review is now available online in PNAS Nexus. We explore how metal nanoclusters can be synthesized and functionalized in water, from their molecular interfaces to emerging applications.",
+    "textZh": "我们关于水相金属纳米团簇的综述已在《PNAS Nexus》在线发表。文章从分子界面出发，探讨了金属纳米团簇在水相中的合成、功能化及其新兴应用。"
   },
   {
     "date": "2025-11-20",
@@ -148,18 +157,45 @@
     "date": "2025-08-13",
     "displayDate": "AUG 13",
     "category": "PUBLICATION",
-    "title": "Adv. Mater. Accepted: Precise Surface Engineering of Metal Nanoclusters",
+    "title": "Programming Nanocluster Surfaces with Ligands",
     "journal": "Advanced Materials",
-    "text": "Our Perspective on ligand programming for functional design of metal nanoclusters was accepted by Advanced Materials.",
-    "textZh": "我们关于金属纳米团簇配体编程与功能设计的观点文章被《Advanced Materials》接收。"
+    "text": "Our Perspective has been published in Advanced Materials. We discuss how the deliberate design and arrangement of surface ligands can give metal nanoclusters new functions.",
+    "textZh": "我们的展望文章已在《Advanced Materials》发表。文章探讨了如何通过精确设计与排布表面配体，赋予金属纳米团簇新的功能。"
   },
   {
     "date": "2025-05-10",
     "displayDate": "May 10",
     "category": "PUBLICATION",
-    "title": "CCS Chem. Accepted: Competing Bonding to Build Novel Gold Sulfido Clusters",
+    "title": "Bringing Sulfido Ligands into Gold Clusters",
     "journal": "CCS Chemistry",
-    "text": "Our research article on integrating sulfido ligands into gold clusters was accepted by CCS Chemistry.",
-    "textZh": "我们关于将硫离子配体引入金纳米团簇的研究文章被《CCS Chemsitry》接收。"
+    "text": "Our study has been accepted for publication in CCS Chemistry. We show how competition between different bonding interactions enables sulfido ligands to be incorporated into thiolate–gold(I) clusters.",
+    "textZh": "我们的研究已被《CCS Chemistry》接收。我们揭示了如何利用不同成键作用之间的竞争，将硫离子配体引入硫醇盐保护的金(I)团簇。"
+  },
+  {
+    "date": "2025-03-13",
+    "displayDate": "Mar 13",
+    "category": "PUBLICATION",
+    "journal": "Chemical Science",
+    "title": "Glutathione Beyond Biology",
+    "text": "Our review has been published in Chemical Science. We explore how glutathione, a naturally occurring tripeptide, helps shape the synthesis, surface chemistry and functions of metal nanomaterials.",
+    "textZh": "我们关于谷胱甘肽的综述已在《Chemical Science》发表。文章探讨了这种天然三肽如何参与金属纳米材料的合成，并调控其表面化学与功能。"
+  },
+  {
+    "date": "2024-09-24",
+    "displayDate": "Sep 24",
+    "category": "PUBLICATION",
+    "journal": "ACS Nano",
+    "title": "Towards Smarter Nanocluster Synthesis",
+    "text": "Our Perspective has been published in ACS Nano. We discuss how automation, data analysis and artificial intelligence could work together to guide the synthesis of atomically precise metal nanoclusters.",
+    "textZh": "我们关于智能合成的展望文章已在《ACS Nano》发表。文章探讨了自动化实验、数据分析与人工智能如何协同指导原子精确金属纳米团簇的合成。"
+  },
+  {
+    "date": "2024-07-30",
+    "displayDate": "Jul 30",
+    "category": "PUBLICATION",
+    "journal": "National Science Review",
+    "title": "Golden Insights from a Silver Superatom",
+    "text": "Our commentary has been published in National Science Review. We discuss what a silver superatom can teach us about the similarities and differences between gold and silver at the atomic scale.",
+    "textZh": "我们的评述文章已在《National Science Review》发表。我们从一个银超原子出发，探讨金与银在原子尺度上的相似性与差异。"
   }
 ]
