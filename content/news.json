@@ -57,6 +57,7 @@
   },
   {
     "date": "2026-04-02",
+    "hidden": true,
     "datePrecision": "month",
     "displayDate": "APR 2026",
     "category": "CONFERENCE",

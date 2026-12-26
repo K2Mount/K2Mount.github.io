@@ -175,7 +175,7 @@ function renderNews(news = [], limit = null) {
   const target = document.querySelector("[data-news]");
   if (!target) return;
 
-  const sorted = [...news].sort((a, b) => newsTimestamp(b) - newsTimestamp(a));
+  const sorted = news.filter((item) => !item.hidden).sort((a, b) => newsTimestamp(b) - newsTimestamp(a));
   const items = limit ? sorted.slice(0, limit) : sorted;
   let currentYear = "";
   target.innerHTML = items
